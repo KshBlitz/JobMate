@@ -3,7 +3,7 @@ import pandas as pd
 import re
 from datetime import datetime
 
-API_KEY = "a1ba3a12c4msh554cd4c96c4b50cp1b3c49jsn27db84624118"
+API_KEY = "Your_API_Key"
 
 url = "https://jsearch.p.rapidapi.com/search"
 
